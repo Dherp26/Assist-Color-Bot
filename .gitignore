@@ -1,0 +1,13 @@
+.venv/
+.venv-windows/
+__pycache__/
+*.py[cod]
+build/
+dist/
+release/
+.pyarmor/
+*.spec
+pyarmor*.log
+pyarmor-regfile-*.zip
+pyarmor-ci-*.zip
+.DS_Store
